@@ -1,0 +1,13 @@
+Original Text: THEORETICAL CRYPTANALYSIS LED TO THE COLOSSUS
+Ciphertext:    IWTDGTIXRPA RGNEIPCPANHXH ATS ID IWT RDADHHJH
+Secret Key:    15
+
+Commencing Brute Force...
+--- Starting Brute-Force Attack on Ciphertext (Key Space: 26) ---
+Trial Key 00: IWTDGTIXRPA RGNEIPCP...
+Trial Key 05: DROYBODSMKV MBIZDKXK...
+Trial Key 10: YMJTWJYNHFQ HWDUYFSF...
+
+[!] Success in 0.1240 ms.
+Key found: 15
+Plaintext: THEORETICAL CRYPTANALYSIS LED TO THE COLOSSUS
